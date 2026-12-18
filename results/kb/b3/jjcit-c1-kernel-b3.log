@@ -1,0 +1,47 @@
+[{"stream_name":"stdout","time":10.144880773,"data":"09:42:42 fetched 8 files, identical to kernel A\n"}
+,{"stream_name":"stdout","time":16.091837694,"data":"09:42:48 corpus ASTD {'n_uniques': 9932, 'n_with_shingles': 9926, 'max_bucket': 25, 'jaccard_checks': 3221, 'edges_ge_low': 1756} 4.0 s\n"}
+,{"stream_name":"stdout","time":83.110292627,"data":"09:43:55 corpus HARD {'n_uniques': 103532, 'n_with_shingles': 103514, 'max_bucket': 243, 'jaccard_checks': 590279, 'edges_ge_low': 15306} 67.0 s\n"}
+,{"stream_name":"stdout","time":83.339354486,"data":"09:43:55 A4u checks and descriptives 0.2 s\n"}
+,{"stream_name":"stdout","time":93.959000315,"data":"09:44:06 A4u svm fast path True [{'n_train': 6008, 'same_matrices': True, 'n_features': 51621, 'prediction_agreement': 1.0}, {'n_train': 5842, 'same_matrices': True, 'n_features': 51189, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":96.307750367,"data":"09:44:08 A4u lr fast path True [{'n_train': 6008, 'same_matrices': True, 'n_features': 14568, 'prediction_agreement': 1.0}, {'n_train': 5842, 'same_matrices': True, 'n_features': 14189, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":134.897907655,"data":"09:44:46 A4u svm q80 fits 100 / 100 wall 38.5 s conv 0\n"}
+,{"stream_name":"stdout","time":176.520243941,"data":"09:45:28 A4u svm e fits 100 / 100 wall 41.5 s conv 0\n"}
+,{"stream_name":"stdout","time":177.710482908,"data":"09:45:29 A4u svm complet fits 1 / 1 wall 1.2 s conv 0\n"}
+,{"stream_name":"stdout","time":196.776774031,"data":"09:45:48 A4u svm closed fits 40 / 40 wall 19.0 s conv 0\n"}
+,{"stream_name":"stdout","time":213.285379693,"data":"09:46:05 A4u svm q60 fits 40 / 40 wall 16.4 s conv 0\n"}
+,{"stream_name":"stdout","time":216.50960684,"data":"09:46:08 A4u lr q80 fits 40 / 40 wall 3.1 s conv 0\n"}
+,{"stream_name":"stdout","time":219.69513414,"data":"09:46:11 A4u lr e fits 40 / 40 wall 3.1 s conv 0\n"}
+,{"stream_name":"stdout","time":219.969210616,"data":"09:46:12 A4u lr complet fits 1 / 1 wall 0.2 s conv 0\n"}
+,{"stream_name":"stdout","time":220.012851189,"data":"09:46:12 A4u done 136.9 s\n"}
+,{"stream_name":"stdout","time":220.129019524,"data":"09:46:12 A4b checks and descriptives 0.1 s\n"}
+,{"stream_name":"stdout","time":222.788700946,"data":"09:46:14 A4b svm fast path True [{'n_train': 1924, 'same_matrices': True, 'n_features': 28289, 'prediction_agreement': 1.0}, {'n_train': 1906, 'same_matrices': True, 'n_features': 28175, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":223.237587453,"data":"09:46:15 A4b lr fast path True [{'n_train': 1924, 'same_matrices': True, 'n_features': 4885, 'prediction_agreement': 1.0}, {'n_train': 1906, 'same_matrices': True, 'n_features': 4806, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":236.13380784,"data":"09:46:28 A4b svm q80 fits 100 / 100 wall 12.9 s conv 0\n"}
+,{"stream_name":"stdout","time":249.059874061,"data":"09:46:41 A4b svm e fits 100 / 100 wall 12.9 s conv 0\n"}
+,{"stream_name":"stdout","time":249.465828755,"data":"09:46:41 A4b svm complet fits 1 / 1 wall 0.4 s conv 0\n"}
+,{"stream_name":"stdout","time":254.751518895,"data":"09:46:46 A4b svm closed fits 40 / 40 wall 5.3 s conv 0\n"}
+,{"stream_name":"stdout","time":259.926568264,"data":"09:46:52 A4b svm q60 fits 40 / 40 wall 5.1 s conv 0\n"}
+,{"stream_name":"stdout","time":260.784878901,"data":"09:46:52 A4b lr q80 fits 40 / 40 wall 0.8 s conv 0\n"}
+,{"stream_name":"stdout","time":261.612817316,"data":"09:46:53 A4b lr e fits 40 / 40 wall 0.8 s conv 0\n"}
+,{"stream_name":"stdout","time":261.757620731,"data":"09:46:53 A4b lr complet fits 1 / 1 wall 0.1 s conv 0\n"}
+,{"stream_name":"stdout","time":261.776608438,"data":"09:46:53 A4b done 41.7 s\n"}
+,{"stream_name":"stdout","time":264.18679876,"data":"09:46:56 Hb checks and descriptives 2.4 s\n"}
+,{"stream_name":"stdout","time":392.369728806,"data":"09:49:04 Hb svm fast path True [{'n_train': 84558, 'same_matrices': True, 'n_features': 156690, 'prediction_agreement': 1.0}, {'n_train': 83313, 'same_matrices': True, 'n_features': 156629, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":433.846779144,"data":"09:49:45 Hb lr fast path True [{'n_train': 84558, 'same_matrices': True, 'n_features': 193927, 'prediction_agreement': 1.0}, {'n_train': 83313, 'same_matrices': True, 'n_features': 193819, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":728.402998396,"data":"09:54:40 Hb svm q80 fits 100 / 100 wall 293.1 s conv 0\n"}
+,{"stream_name":"stdout","time":1040.098914435,"data":"09:59:52 Hb svm e fits 100 / 100 wall 309.7 s conv 0\n"}
+,{"stream_name":"stdout","time":1047.720825111,"data":"09:59:59 Hb svm complet fits 1 / 1 wall 7.1 s conv 0\n"}
+,{"stream_name":"stdout","time":1151.166510228,"data":"10:01:43 Hb svm closed fits 40 / 40 wall 102.4 s conv 0\n"}
+,{"stream_name":"stdout","time":1253.738660576,"data":"10:03:25 Hb svm q60 fits 40 / 40 wall 101.4 s conv 0\n"}
+,{"stream_name":"stdout","time":1316.45393732,"data":"10:04:28 Hb lr q80 fits 40 / 40 wall 61.5 s conv 0\n"}
+,{"stream_name":"stdout","time":1378.738459869,"data":"10:05:30 Hb lr e fits 40 / 40 wall 61.0 s conv 0\n"}
+,{"stream_name":"stdout","time":1383.646562408,"data":"10:05:35 Hb lr complet fits 1 / 1 wall 4.1 s conv 0\n"}
+,{"stream_name":"stdout","time":1384.45101014,"data":"10:05:36 Hb done 1121.9 s\n"}
+,{"stream_name":"stdout","time":1384.451629547,"data":"10:05:36 done 1382.7 s\n"}
+,{"stream_name":"stderr","time":1387.922068748,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1387.922105129,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1388.288916345,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1388.288997528,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1390.299349052,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1392.101624317,"data":"[NbConvertApp] Writing 630669 bytes to __results__.html\n"}
+]

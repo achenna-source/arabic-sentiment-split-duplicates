@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":14.154917025,"data":"09:42:42 fetched 9 files, identical to kernel A\n"}
+,{"stream_name":"stdout","time":81.257553592,"data":"09:43:49 corpus LABR {'n_uniques': 59630, 'n_with_shingles': 59521, 'max_bucket': 224, 'jaccard_checks': 46644, 'edges_ge_low': 1742} 66.7 s\n"}
+,{"stream_name":"stdout","time":82.820027822,"data":"09:43:51 L2u checks and descriptives 1.6 s\n"}
+,{"stream_name":"stdout","time":230.452561419,"data":"09:46:19 L2u svm fast path True [{'n_train': 40845, 'same_matrices': True, 'n_features': 205740, 'prediction_agreement': 1.0}, {'n_train': 39407, 'same_matrices': True, 'n_features': 205242, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":281.867943685,"data":"09:47:10 L2u lr fast path True [{'n_train': 40845, 'same_matrices': True, 'n_features': 310975, 'prediction_agreement': 1.0}, {'n_train': 39407, 'same_matrices': True, 'n_features': 308670, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":506.666821952,"data":"09:50:55 L2u svm q80 fits 100 / 100 wall 224.2 s conv 0\n"}
+,{"stream_name":"stdout","time":731.937800288,"data":"09:54:40 L2u svm e fits 100 / 100 wall 224.6 s conv 0\n"}
+,{"stream_name":"stdout","time":737.820327988,"data":"09:54:46 L2u svm complet fits 1 / 1 wall 5.7 s conv 0\n"}
+,{"stream_name":"stdout","time":828.388799696,"data":"09:56:17 L2u svm closed fits 40 / 40 wall 90.2 s conv 0\n"}
+,{"stream_name":"stdout","time":915.8554538,"data":"09:57:44 L2u svm q60 fits 40 / 40 wall 87.0 s conv 0\n"}
+,{"stream_name":"stdout","time":980.541056715,"data":"09:58:49 L2u lr q80 fits 40 / 40 wall 64.2 s conv 0\n"}
+,{"stream_name":"stdout","time":1046.817688727,"data":"09:59:55 L2u lr e fits 40 / 40 wall 65.8 s conv 0\n"}
+,{"stream_name":"stdout","time":1050.718641558,"data":"09:59:59 L2u lr complet fits 1 / 1 wall 3.6 s conv 0\n"}
+,{"stream_name":"stdout","time":1051.000159644,"data":"09:59:59 L2u done 969.5 s\n"}
+,{"stream_name":"stdout","time":1051.377831943,"data":"10:00:00 L5b checks and descriptives 0.4 s\n"}
+,{"stream_name":"stdout","time":1102.673786013,"data":"10:00:51 L5b svm fast path True [{'n_train': 11760, 'same_matrices': True, 'n_features': 125012, 'prediction_agreement': 1.0}, {'n_train': 11636, 'same_matrices': True, 'n_features': 124912, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":1112.992058807,"data":"10:01:01 L5b lr fast path True [{'n_train': 11760, 'same_matrices': True, 'n_features': 94005, 'prediction_agreement': 1.0}, {'n_train': 11636, 'same_matrices': True, 'n_features': 93833, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":1386.572753988,"data":"10:05:35 L5b svm q80 fits 100 / 100 wall 273.4 s conv 0\n"}
+,{"stream_name":"stdout","time":1660.213742993,"data":"10:10:08 L5b svm e fits 100 / 100 wall 273.4 s conv 0\n"}
+,{"stream_name":"stdout","time":1667.257911711,"data":"10:10:15 L5b svm complet fits 1 / 1 wall 7.0 s conv 0\n"}
+,{"stream_name":"stdout","time":1776.554145735,"data":"10:12:05 L5b svm closed fits 40 / 40 wall 109.1 s conv 0\n"}
+,{"stream_name":"stdout","time":1886.026323719,"data":"10:13:54 L5b svm q60 fits 40 / 40 wall 109.3 s conv 0\n"}
+,{"stream_name":"stdout","time":1912.64777405,"data":"10:14:21 L5b lr q80 fits 40 / 40 wall 26.4 s conv 0\n"}
+,{"stream_name":"stdout","time":1939.493659566,"data":"10:14:48 L5b lr e fits 40 / 40 wall 26.7 s conv 0\n"}
+,{"stream_name":"stdout","time":1941.124079883,"data":"10:14:49 L5b lr complet fits 1 / 1 wall 1.5 s conv 0\n"}
+,{"stream_name":"stdout","time":1941.239520058,"data":"10:14:49 L5b done 890.1 s\n"}
+,{"stream_name":"stdout","time":1941.838319773,"data":"10:14:50 L2b checks and descriptives 0.6 s\n"}
+,{"stream_name":"stdout","time":1973.766567277,"data":"10:15:22 L2b svm fast path True [{'n_train': 13160, 'same_matrices': True, 'n_features': 131046, 'prediction_agreement': 1.0}, {'n_train': 12912, 'same_matrices': True, 'n_features': 130867, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":1982.303326329,"data":"10:15:30 L2b lr fast path True [{'n_train': 13160, 'same_matrices': True, 'n_features': 104691, 'prediction_agreement': 1.0}, {'n_train': 12912, 'same_matrices': True, 'n_features': 104306, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":2060.274656766,"data":"10:16:48 L2b svm q80 fits 100 / 100 wall 77.8 s conv 0\n"}
+,{"stream_name":"stdout","time":2138.702489166,"data":"10:18:07 L2b svm e fits 100 / 100 wall 78.2 s conv 0\n"}
+,{"stream_name":"stdout","time":2140.925522316,"data":"10:18:09 L2b svm complet fits 1 / 1 wall 2.1 s conv 0\n"}
+,{"stream_name":"stdout","time":2172.551472361,"data":"10:18:41 L2b svm closed fits 40 / 40 wall 31.5 s conv 0\n"}
+,{"stream_name":"stdout","time":2204.220991675,"data":"10:19:12 L2b svm q60 fits 40 / 40 wall 31.5 s conv 0\n"}
+,{"stream_name":"stdout","time":2219.231348838,"data":"10:19:27 L2b lr q80 fits 40 / 40 wall 14.8 s conv 0\n"}
+,{"stream_name":"stdout","time":2233.932332743,"data":"10:19:42 L2b lr e fits 40 / 40 wall 14.5 s conv 0\n"}
+,{"stream_name":"stdout","time":2235.019978571,"data":"10:19:43 L2b lr complet fits 1 / 1 wall 0.9 s conv 0\n"}
+,{"stream_name":"stdout","time":2235.165786782,"data":"10:19:43 L2b done 293.8 s\n"}
+,{"stream_name":"stdout","time":2235.166152951,"data":"10:19:43 done 2233.6 s\n"}
+,{"stream_name":"stderr","time":2238.666794031,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2238.666834215,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2239.02601763,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2239.026049976,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2241.131530634,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2242.910881842,"data":"[NbConvertApp] Writing 630669 bytes to __results__.html\n"}
+]

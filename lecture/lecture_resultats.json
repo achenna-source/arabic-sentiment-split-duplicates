@@ -1,0 +1,82 @@
+{
+ "sheet": "feuille_lecture.xlsx",
+ "n_rows": 272,
+ "benches": {
+  "LABR": {
+   "near": {
+    "n": 89,
+    "oui": 89,
+    "non": 0,
+    "douteux": 0,
+    "rate_oui": 1.0,
+    "wilson95": [
+     0.9586234541380101,
+     1.0
+    ]
+   },
+   "exact": {
+    "n": 20,
+    "oui": 20,
+    "non": 0,
+    "douteux": 0,
+    "rate_oui": 1.0,
+    "wilson95": [
+     0.8388748398148705,
+     1.0000000000000002
+    ]
+   },
+   "decoy": {
+    "n": 30,
+    "oui": 18,
+    "non": 5,
+    "douteux": 7,
+    "rate_oui": 0.6,
+    "wilson95": [
+     0.42320360121215705,
+     0.7540937198355525
+    ]
+   },
+   "precision_near": 1.0,
+   "main_variant": "q80",
+   "non_testable": false
+  },
+  "ASTD": {
+   "near": {
+    "n": 83,
+    "oui": 83,
+    "non": 0,
+    "douteux": 0,
+    "rate_oui": 1.0,
+    "wilson95": [
+     0.9557646896910507,
+     1.0
+    ]
+   },
+   "exact": {
+    "n": 20,
+    "oui": 20,
+    "non": 0,
+    "douteux": 0,
+    "rate_oui": 1.0,
+    "wilson95": [
+     0.8388748398148705,
+     1.0000000000000002
+    ]
+   },
+   "decoy": {
+    "n": 30,
+    "oui": 17,
+    "non": 3,
+    "douteux": 10,
+    "rate_oui": 0.5666666666666667,
+    "wilson95": [
+     0.39197306873128,
+     0.7262251453005263
+    ]
+   },
+   "precision_near": 1.0,
+   "main_variant": "q80",
+   "non_testable": false
+  }
+ }
+}

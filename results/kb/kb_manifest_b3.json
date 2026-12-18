@@ -1,0 +1,57 @@
+{
+ "protocol": "protocole_principal.md v1 (kernel B, CPU), ecarts 1-2",
+ "group": "b3",
+ "tasks": [
+  "A4u",
+  "A4b",
+  "Hb"
+ ],
+ "ka_dir": "/kaggle/input/notebooks/abdelbassetchenna/jjcit-c1-kernel-a",
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "cpu_count": 4,
+ "n_jobs": 4,
+ "started": "2026-12-18 09:42:38",
+ "versions": {
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3"
+ },
+ "files": {
+  "astd/Tweets.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/Tweets.txt",
+   "sha256": "616de26a4e420d98611e16a2c4b61be6b83fd6e6951a8a4985da565871506e04"
+  },
+  "astd/4class-balanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-balanced-train.txt",
+   "sha256": "7d9db91fb331ccc76837da42a66976988598accb093b3a14b17ebe8446982d45"
+  },
+  "astd/4class-balanced-validation.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-balanced-validation.txt",
+   "sha256": "a409ff5fc39d90da58d68c57274078ad816dbaaf1a708f7b60a7f4194108db44"
+  },
+  "astd/4class-balanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-balanced-test.txt",
+   "sha256": "419dbe78dbdc57fd96ec01aab2db229f94ffe46dbf6dd8fb93d300e848f65ea1"
+  },
+  "astd/4class-unbalanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-unbalanced-train.txt",
+   "sha256": "8185cfd11bf53ae26aadbee355ee9f509863511ffebed63b4b64c504a8a73b5d"
+  },
+  "astd/4class-unbalanced-validation.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-unbalanced-validation.txt",
+   "sha256": "2b262a9141a99220ccd69390417f1eaf1b7f0ae67b8e0e7aa85308fd7c12ad0a"
+  },
+  "astd/4class-unbalanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mahmoudnabil/ASTD/master/data/4class-unbalanced-test.txt",
+   "sha256": "0d93a959c8c76605800c286850fe7db68862f83b86b40b986f437b4ae3a02ffd"
+  },
+  "hard/balanced-reviews.zip": {
+   "url": "https://raw.githubusercontent.com/elnagara/HARD-Arabic-Dataset/master/data/balanced-reviews.zip",
+   "sha256": "1939c1ca59ff50bd3887223b153c7fb5c9fd232b405320244c55791bc8b5d448"
+  }
+ },
+ "seconds_total": 1382.7,
+ "finished": "2026-12-18 10:05:36"
+}

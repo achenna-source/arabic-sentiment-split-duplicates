@@ -1,0 +1,152 @@
+{
+ "rule": "bench passes if max task ceiling >= 1.00 points; G0 passes if >= 2 of 3 benches pass",
+ "tasks": [
+  {
+   "task": "L5u",
+   "bench": "LABR",
+   "n_test": 12651,
+   "f": 0.09058572444866018,
+   "f_wilson95": [
+    0.08570776410528251,
+    0.09571224548875717
+   ],
+   "f_exact": 0.08355070745395621,
+   "a_clean": 0.45945241199478487,
+   "a_leak": 0.7835951134380453,
+   "a_all": 0.4888151134297684,
+   "ceiling_points": 4.89658948584283,
+   "task_pass": true,
+   "contra_any_among_leaked": 0.20506108202443282,
+   "contra_all_among_leaked": 0.0549738219895288
+  },
+  {
+   "task": "L2u",
+   "bench": "LABR",
+   "n_test": 10211,
+   "f": 0.09313485456860249,
+   "f_wilson95": [
+    0.08764993198136903,
+    0.09892579379499747
+   ],
+   "f_exact": 0.08637743609832534,
+   "a_clean": 0.8965442764578834,
+   "a_leak": 0.9674027339642481,
+   "a_all": 0.9031436685926941,
+   "ceiling_points": 0.9635333766384577,
+   "task_pass": false,
+   "contra_any_among_leaked": 0.01892744479495268,
+   "contra_all_among_leaked": 0.004206098843322818
+  },
+  {
+   "task": "L5b",
+   "bench": "LABR",
+   "n_test": 2935,
+   "f": 0.034071550255536626,
+   "f_wilson95": [
+    0.0280935043960381,
+    0.041267657726293816
+   ],
+   "f_exact": 0.03202725724020443,
+   "a_clean": 0.39470899470899473,
+   "a_leak": 0.77,
+   "a_all": 0.40749574105621805,
+   "ceiling_points": 2.062320290599677,
+   "task_pass": true,
+   "contra_any_among_leaked": 0.32,
+   "contra_all_among_leaked": 0.12
+  },
+  {
+   "task": "L2b",
+   "bench": "LABR",
+   "n_test": 3288,
+   "f": 0.05474452554744526,
+   "f_wilson95": [
+    0.04747583005133239,
+    0.0630524148310759
+   ],
+   "f_exact": 0.053832116788321165,
+   "a_clean": 0.8153153153153153,
+   "a_leak": 0.9888888888888889,
+   "a_all": 0.8248175182481752,
+   "ceiling_points": 1.0110475438942594,
+   "task_pass": true,
+   "contra_any_among_leaked": 0.011111111111111112,
+   "contra_all_among_leaked": 0.0
+  },
+  {
+   "task": "A4u",
+   "bench": "ASTD",
+   "n_test": 1999,
+   "f": 0.05252626313156578,
+   "f_wilson95": [
+    0.04357684817773107,
+    0.06319219134511711
+   ],
+   "f_exact": 0.011005502751375688,
+   "a_clean": 0.6779303062302007,
+   "a_leak": 0.8380952380952381,
+   "a_all": 0.6863431715857929,
+   "ceiling_points": 1.6917117481655293,
+   "task_pass": true,
+   "contra_any_among_leaked": 0.2571428571428571,
+   "contra_all_among_leaked": 0.17142857142857143
+  },
+  {
+   "task": "A4b",
+   "bench": "ASTD",
+   "n_test": 636,
+   "f": 0.018867924528301886,
+   "f_wilson95": [
+    0.010825595059937531,
+    0.032687463518626975
+   ],
+   "f_exact": 0.0047169811320754715,
+   "a_clean": 0.47596153846153844,
+   "a_leak": 0.6666666666666666,
+   "a_all": 0.47955974842767296,
+   "ceiling_points": 0.9887518142235124,
+   "task_pass": false,
+   "contra_any_among_leaked": 0.4166666666666667,
+   "contra_all_among_leaked": 0.3333333333333333
+  },
+  {
+   "task": "H2",
+   "bench": "HARD",
+   "n_test": 10570,
+   "f": 0.031125827814569535,
+   "f_wilson95": [
+    0.027981805191752654,
+    0.03461053283932261
+   ],
+   "f_exact": 0.02544938505203406,
+   "a_clean": 0.92774143150083,
+   "a_leak": 0.9817629179331308,
+   "a_all": 0.9294228949858089,
+   "ceiling_points": 0.2249107761232444,
+   "task_pass": false,
+   "contra_any_among_leaked": 0.03951367781155015,
+   "contra_all_among_leaked": 0.0121580547112462
+  }
+ ],
+ "benches": {
+  "LABR": {
+   "best_ceiling_points": 4.89658948584283,
+   "pass": true
+  },
+  "ASTD": {
+   "best_ceiling_points": 1.6917117481655293,
+   "pass": true
+  },
+  "HARD": {
+   "best_ceiling_points": 0.2249107761232444,
+   "pass": false
+  }
+ },
+ "n_bench_pass": 2,
+ "verdict": "PASS",
+ "corpus_dup_rate": {
+  "LABR": 0.10028929604628736,
+  "ASTD": 0.01419148510893464,
+  "HARD": 0.026755473140456773
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "title": "Train-test duplicates in the official splits of LABR and ASTD: cleaned split indices, code and results",
+ "upload_type": "dataset",
+ "description": "<p>Companion data and code of the article <em>Train-Test Duplicates in the Official Splits of Arabic Sentiment Benchmarks: Prevalence, Label Conflicts and a Matched-Control Estimate of Score Inflation</em>.</p><p>Cleaned training indices for the four official LABR splits and the two official ASTD splits (and a random HARD split used as a reference), lists of leaked and clean test items, the Kaggle kernels and analysis scripts, the kernel outputs behind every number of the article, the frozen protocol with its dated amendments, and the blind check of the near-duplicate detector. No benchmark text is included: every file refers to items by their index in the original releases.</p>",
+ "creators": [
+  {
+   "name": "Chenna, Abdelbassette",
+   "affiliation": "Université de Batna 2, Algeria",
+   "orcid": "0009-0003-4671-1182"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "language": "eng",
+ "keywords": [
+  "Arabic sentiment analysis",
+  "data leakage",
+  "train-test duplicates",
+  "benchmark evaluation",
+  "LABR",
+  "ASTD"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/mohamedadaly/LABR",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/mahmoudnabil/ASTD",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/elnagara/HARD-Arabic-Dataset",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ]
+}

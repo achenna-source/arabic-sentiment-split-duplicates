@@ -1,0 +1,61 @@
+{
+ "protocol": "protocole_principal.md v1 (kernel B, CPU), ecarts 1-2",
+ "group": "b2",
+ "tasks": [
+  "L2u",
+  "L5b",
+  "L2b"
+ ],
+ "ka_dir": "/kaggle/input/notebooks/abdelbassetchenna/jjcit-c1-kernel-a",
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "cpu_count": 4,
+ "n_jobs": 4,
+ "started": "2026-12-18 09:42:34",
+ "versions": {
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3"
+ },
+ "files": {
+  "labr/reviews.tsv": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/reviews.tsv",
+   "sha256": "a72f1b8ece766c918dfdb3c31c2a2da4f408dd2f69a24aef5187c85f313edb04"
+  },
+  "labr/2class-balanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/2class-balanced-train.txt",
+   "sha256": "a33aa8501dec779d6a160f32971e185623b91cfca944c2efb5f1a34c473d4172"
+  },
+  "labr/2class-balanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/2class-balanced-test.txt",
+   "sha256": "02b47e23d0187d229b91f3da9f92c4df11c6e174aa9db88a209cb3aaae062df0"
+  },
+  "labr/2class-unbalanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/2class-unbalanced-train.txt",
+   "sha256": "b043ae1c295f13960d8f121414a98df3bd7c7983dfb52e8674d25f2c76963195"
+  },
+  "labr/2class-unbalanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/2class-unbalanced-test.txt",
+   "sha256": "ae194e56d4d20300d0ace40a0dae2bf37a7e81e5a4fa4863673c2aefd3a697b7"
+  },
+  "labr/5class-balanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/5class-balanced-train.txt",
+   "sha256": "389473fb7e673f60b42d0a8f1c6478f0930a61ae0a069f7b83c6ea670fe8171d"
+  },
+  "labr/5class-balanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/5class-balanced-test.txt",
+   "sha256": "0ca1ef7d5c286514defe6d45d1d72696bfdd169364b0d69d1f02beb9fbfe89cf"
+  },
+  "labr/5class-unbalanced-train.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/5class-unbalanced-train.txt",
+   "sha256": "cda1d2b817b8042847a0c35521527c2ed77df9cf5fdd3bcd50a103777e38fa63"
+  },
+  "labr/5class-unbalanced-test.txt": {
+   "url": "https://raw.githubusercontent.com/mohamedadaly/LABR/master/data/5class-unbalanced-test.txt",
+   "sha256": "11d8b95f099e0210a3fca91f178886137133c8e24322adce74286b80af25284f"
+  }
+ },
+ "seconds_total": 2233.6,
+ "finished": "2026-12-18 10:19:43"
+}

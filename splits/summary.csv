@@ -1,0 +1,8 @@
+task,benchmark,split,train,train_dedup,removed,train_dedup_exact,test,leaked,leaked_exact,clean
+L5u,LABR,5class-unbalanced,50606,48918,1688,49038,12651,1146,1057,11505
+L2u,LABR,2class-unbalanced,40845,39407,1438,39498,10211,951,882,9260
+L5b,LABR,5class-balanced,11760,11636,124,11643,2935,100,94,2835
+L2b,LABR,2class-balanced,13160,12912,248,12923,3288,180,177,3108
+A4u,ASTD,4class-unbalanced,6008,5842,166,5985,1999,105,22,1894
+A4b,ASTD,4class-balanced,1924,1906,18,1920,636,12,3,624
+Hb,HARD,random-80-10-10-seed42,84558,83313,1245,83473,10570,329,269,10241

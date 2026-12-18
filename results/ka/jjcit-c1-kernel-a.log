@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":9.959990737,"data":"20:44:46 fetched 17 files\n"}
+,{"stream_name":"stdout","time":15.60104034,"data":"20:44:52 corpus ASTD {'n_uniques': 9932, 'n_with_shingles': 9926, 'max_bucket': 25, 'jaccard_checks': 3221, 'edges_ge_low': 1756, 'seconds': 3.5}\n"}
+,{"stream_name":"stdout","time":84.520371842,"data":"20:46:00 corpus LABR {'n_uniques': 59630, 'n_with_shingles': 59521, 'max_bucket': 224, 'jaccard_checks': 46644, 'edges_ge_low': 1742, 'seconds': 68.9}\n"}
+,{"stream_name":"stdout","time":144.701988992,"data":"20:47:01 corpus HARD {'n_uniques': 103532, 'n_with_shingles': 103514, 'max_bucket': 243, 'jaccard_checks': 590279, 'edges_ge_low': 15306, 'seconds': 60.2}\n"}
+,{"stream_name":"stdout","time":145.924584139,"data":"20:47:02 tmi and user-book done\n"}
+,{"stream_name":"stdout","time":159.577840738,"data":"20:47:16 L5u f_q80 0.09058572444866018 D_q80 1688 shortfall_max 0.13092417061611375 13.7 s\n"}
+,{"stream_name":"stdout","time":169.201449384,"data":"20:47:25 L2u f_q80 0.09313485456860249 D_q80 1438 shortfall_max 0.21349095966620307 9.6 s\n"}
+,{"stream_name":"stdout","time":170.317901809,"data":"20:47:26 L5b f_q80 0.034071550255536626 D_q80 124 shortfall_max 0.22580645161290322 1.1 s\n"}
+,{"stream_name":"stdout","time":172.148215908,"data":"20:47:28 L2b f_q80 0.05474452554744526 D_q80 248 shortfall_max 0.15725806451612903 1.8 s\n"}
+,{"stream_name":"stdout","time":172.855965262,"data":"20:47:29 A4u f_q80 0.05252626313156578 D_q80 166 shortfall_max 0.012048192771084338 0.7 s\n"}
+,{"stream_name":"stdout","time":173.085323434,"data":"20:47:29 A4b f_q80 0.018867924528301886 D_q80 18 shortfall_max 0.1111111111111111 0.2 s\n"}
+,{"stream_name":"stdout","time":183.764973004,"data":"20:47:40 Hb f_q80 0.031125827814569535 D_q80 1245 shortfall_max 0.07228915662650602 10.7 s\n"}
+,{"stream_name":"stdout","time":183.773797479,"data":"20:47:40 done 181.9 s\n"}
+,{"stream_name":"stderr","time":187.098921127,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":187.098965984,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":187.478832964,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":187.478863261,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":189.655897533,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":191.344736621,"data":"[NbConvertApp] Writing 505074 bytes to __results__.html\n"}
+]

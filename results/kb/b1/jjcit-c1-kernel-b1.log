@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":8.568468533,"data":"09:42:27 fetched 9 files, identical to kernel A\n"}
+,{"stream_name":"stdout","time":75.402288189,"data":"09:43:33 corpus LABR {'n_uniques': 59630, 'n_with_shingles': 59521, 'max_bucket': 224, 'jaccard_checks': 46644, 'edges_ge_low': 1742} 66.4 s\n"}
+,{"stream_name":"stdout","time":77.293149666,"data":"09:43:35 L5u checks and descriptives 1.9 s\n"}
+,{"stream_name":"stdout","time":348.657128225,"data":"09:48:07 L5u svm fast path True [{'n_train': 50606, 'same_matrices': True, 'n_features': 221320, 'prediction_agreement': 1.0}, {'n_train': 48918, 'same_matrices': True, 'n_features': 220646, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":452.449891774,"data":"09:49:50 L5u lr fast path True [{'n_train': 50606, 'same_matrices': True, 'n_features': 380462, 'prediction_agreement': 1.0}, {'n_train': 48918, 'same_matrices': True, 'n_features': 376459, 'prediction_agreement': 1.0}]\n"}
+,{"stream_name":"stdout","time":2047.384102529,"data":"10:16:25 L5u svm q80 fits 100 / 100 wall 1593.9 s conv 0\n"}
+,{"stream_name":"stdout","time":3502.706584683,"data":"10:40:41 L5u svm e fits 100 / 100 wall 1454.1 s conv 0\n"}
+,{"stream_name":"stdout","time":3540.739280663,"data":"10:41:19 L5u svm complet fits 1 / 1 wall 37.4 s conv 0\n"}
+,{"stream_name":"stdout","time":4146.579404112,"data":"10:51:25 L5u svm closed fits 40 / 40 wall 604.9 s conv 0\n"}
+,{"stream_name":"stdout","time":4738.830040153,"data":"11:01:17 L5u svm q60 fits 40 / 40 wall 591.1 s conv 0\n"}
+,{"stream_name":"stdout","time":4925.98875443,"data":"11:04:24 L5u lr q80 fits 40 / 40 wall 186.0 s conv 0\n"}
+,{"stream_name":"stdout","time":5107.524811761,"data":"11:07:25 L5u lr e fits 40 / 40 wall 180.3 s conv 0\n"}
+,{"stream_name":"stdout","time":5120.493774913,"data":"11:07:38 L5u lr complet fits 1 / 1 wall 12.0 s conv 0\n"}
+,{"stream_name":"stdout","time":5121.474240687,"data":"11:07:39 L5u done 5045.1 s\n"}
+,{"stream_name":"stdout","time":5121.474952795,"data":"11:07:39 done 5119.9 s\n"}
+,{"stream_name":"stderr","time":5125.313841695,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5125.31388301,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5125.676174578,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5125.676207878,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5127.632466869,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5129.381796831,"data":"[NbConvertApp] Writing 630669 bytes to __results__.html\n"}
+]

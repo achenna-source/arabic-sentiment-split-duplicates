@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these cleaned splits or this code, please cite them as below."
+title: "Train-test duplicates in the official splits of LABR and ASTD: cleaned split indices, code and results"
+type: dataset
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/achenna-source/arabic-sentiment-split-duplicates"
+authors:
+  - family-names: Chenna
+    given-names: Abdelbassette
+    affiliation: "Université de Batna 2, Algeria"
+    orcid: "https://orcid.org/0009-0003-4671-1182"
+keywords:
+  - Arabic sentiment analysis
+  - data leakage
+  - train-test duplicates
+  - LABR
+  - ASTD

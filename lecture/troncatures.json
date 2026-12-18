@@ -1,0 +1,54 @@
+{
+ "LABR": {
+  "near": {
+   "n": 89,
+   "truncations": 62,
+   "oui_A_among_truncations": 62,
+   "length_ratio_median": 0.8925373134328358,
+   "length_ratio_min": 0.48484848484848486,
+   "ratio_below_075": 2
+  },
+  "exact": {
+   "n": 20,
+   "truncations": 2,
+   "oui_A_among_truncations": 2,
+   "length_ratio_median": 0.6923076923076923,
+   "length_ratio_min": 0.6666666666666666,
+   "ratio_below_075": 2
+  },
+  "decoy": {
+   "n": 30,
+   "truncations": 12,
+   "oui_A_among_truncations": 9,
+   "length_ratio_median": 0.7237163814180929,
+   "length_ratio_min": 0.5188284518828452,
+   "ratio_below_075": 8
+  }
+ },
+ "ASTD": {
+  "near": {
+   "n": 83,
+   "truncations": 18,
+   "oui_A_among_truncations": 18,
+   "length_ratio_median": 0.9428571428571428,
+   "length_ratio_min": 0.8333333333333334,
+   "ratio_below_075": 0
+  },
+  "exact": {
+   "n": 20,
+   "truncations": 8,
+   "oui_A_among_truncations": 8,
+   "length_ratio_median": 0.9615384615384616,
+   "length_ratio_min": 0.8,
+   "ratio_below_075": 0
+  },
+  "decoy": {
+   "n": 30,
+   "truncations": 2,
+   "oui_A_among_truncations": 2,
+   "length_ratio_median": 0.5897435897435898,
+   "length_ratio_min": 0.584070796460177,
+   "ratio_below_075": 2
+  }
+ }
+}
