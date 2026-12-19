@@ -1,6 +1,6 @@
 # Protocole G0, version 1 (gelé le 2026-12-17, avant toute lecture des données)
 
-Projet : fuite entre séparations dans les bancs de sentiment arabe (piste C1 du conseil du 2026-12-17, voir C:\claude\jjcit_arabic_injection\conseil_2_2026-12-17.md). Revue visée : JJCIT.
+Projet : fuite entre séparations dans les bancs de sentiment arabe (piste C1 du conseil du 2026-12-17, voir [chemin local retiré]). Revue visée : JJCIT.
 
 ## 1. Question de la porte
 

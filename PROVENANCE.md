@@ -1,6 +1,6 @@
 # Provenance
 
-This release was built from commit b4961c0 of the development repository, which is not public because it also holds the reading sheets with the benchmark texts. The tags below mark the order of the study; dates are UTC+1.
+This release was built from commit b8b80a0 of the development repository, which is not public because it also holds the reading sheets with the benchmark texts. The tags below mark the order of the study; dates are UTC+1.
 
 | Tag | Date | Commit | Commit message |
 |---|---|---|---|
@@ -20,11 +20,11 @@ This release was built from commit b4961c0 of the development repository, which 
 
 ## Frozen files
 
-SHA-256 of each file as committed at its tag, and whether the released copy is identical. `ecarts.md` grew by dated amendments; the released copy is the last one.
+SHA-256 of each file as committed at its tag, and whether the released copy is identical. `ecarts.md` grew by dated amendments; the released copy is the last one. A local file path, which pointed to the author's computer, is replaced by "[chemin local retiré]" in the released copies of the Markdown files; such a copy is marked "identical except a local path removed".
 
 | Tag | File | SHA-256 at the tag | Released copy |
 |---|---|---|---|
-| protocole-g0-v1 | `protocole_G0.md` | `d7ae515dc6125cb0b8d7d65f1cc17a6caa148d410f69d7c404177965686b4df3` | identical |
+| protocole-g0-v1 | `protocole_G0.md` | `d7ae515dc6125cb0b8d7d65f1cc17a6caa148d410f69d7c404177965686b4df3` | identical except a local path removed |
 | protocole-g0-v1 | `analyze_g0.py` | `7be3c272a70ebbb0431503de83c0facfd5cc017641c285fa012e6183422d04aa` | identical |
 | protocole-g0-v1 | `kaggle/k_g0/run.py` | `75dac7ec27ead789df86ba84d73115eb74d554868369a08c150c8a337e449739` | identical |
 | protocole-principal-v1 | `protocole_principal.md` | `5329cdcc9b40a05aa3ea232daf26b585fadcef637353a3474da581f872965609` | identical |
