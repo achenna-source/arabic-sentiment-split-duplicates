@@ -1,0 +1,37 @@
+{
+ "protocol": "protocole_principal.md v1 (kernel B, transformer arm), ecart 2",
+ "variant": {
+  "L5u": "q80",
+  "A4u": "q80"
+ },
+ "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+ "revision": "9be352797bdf28a9ae21e2ae582aaaca7abdb22d",
+ "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+ "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+ "gpu": "Tesla T4",
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "numpy": "2.1.3"
+ },
+ "started": "2026-12-19 12:43:05",
+ "files": {
+  "labr/reviews.tsv": "a72f1b8ece766c918dfdb3c31c2a2da4f408dd2f69a24aef5187c85f313edb04",
+  "labr/2class-balanced-train.txt": "a33aa8501dec779d6a160f32971e185623b91cfca944c2efb5f1a34c473d4172",
+  "labr/2class-balanced-test.txt": "02b47e23d0187d229b91f3da9f92c4df11c6e174aa9db88a209cb3aaae062df0",
+  "labr/2class-unbalanced-train.txt": "b043ae1c295f13960d8f121414a98df3bd7c7983dfb52e8674d25f2c76963195",
+  "labr/2class-unbalanced-test.txt": "ae194e56d4d20300d0ace40a0dae2bf37a7e81e5a4fa4863673c2aefd3a697b7",
+  "labr/5class-balanced-train.txt": "389473fb7e673f60b42d0a8f1c6478f0930a61ae0a069f7b83c6ea670fe8171d",
+  "labr/5class-balanced-test.txt": "0ca1ef7d5c286514defe6d45d1d72696bfdd169364b0d69d1f02beb9fbfe89cf",
+  "labr/5class-unbalanced-train.txt": "cda1d2b817b8042847a0c35521527c2ed77df9cf5fdd3bcd50a103777e38fa63",
+  "labr/5class-unbalanced-test.txt": "11d8b95f099e0210a3fca91f178886137133c8e24322adce74286b80af25284f",
+  "astd/Tweets.txt": "616de26a4e420d98611e16a2c4b61be6b83fd6e6951a8a4985da565871506e04",
+  "astd/4class-balanced-train.txt": "7d9db91fb331ccc76837da42a66976988598accb093b3a14b17ebe8446982d45",
+  "astd/4class-balanced-validation.txt": "a409ff5fc39d90da58d68c57274078ad816dbaaf1a708f7b60a7f4194108db44",
+  "astd/4class-balanced-test.txt": "419dbe78dbdc57fd96ec01aab2db229f94ffe46dbf6dd8fb93d300e848f65ea1",
+  "astd/4class-unbalanced-train.txt": "8185cfd11bf53ae26aadbee355ee9f509863511ffebed63b4b64c504a8a73b5d",
+  "astd/4class-unbalanced-validation.txt": "2b262a9141a99220ccd69390417f1eaf1b7f0ae67b8e0e7aa85308fd7c12ad0a",
+  "astd/4class-unbalanced-test.txt": "0d93a959c8c76605800c286850fe7db68862f83b86b40b986f437b4ae3a02ffd"
+ },
+ "seconds_total": 7165.7
+}

@@ -82,6 +82,11 @@ Issue : L5u seule : gonflement établi pour LABR ; ASTD non concluant (borne hau
 - A4b : E_leak - E_clean = 8,46 [-22,26 ; 38,49] ; E_clean IC 90 % [-0,87 ; 0,65] ; H2 non soutenue (descriptive). H3 : concordants 28,57, mixtes 0,00, discordants -25,00 (n = [7, 1, 4]).
 - Hb : E_leak - E_clean = 0,09 [-0,01 ; 0,23] ; E_clean IC 90 % [-0,09 ; 0,02] ; H2 soutenue (descriptive). H3 : concordants 0,05, mixtes 0,00, discordants 0,00 (n = [316, 9, 4]).
 
+## Transformeur
+
+- L5u (q80) : E = 0,75 points, étendue des graines DÉD = 0,49, robuste au modèle : oui, même signe que le SVM : oui.
+- A4u (q80) : E = 0,08 points, étendue des graines DÉD = 0,75, robuste au modèle : non, même signe que le SVM : non.
+
 ## Contrôles
 
 - L5u : structures du noyau A recalculées à l'identique : True ; voie rapide SVM True, LR True ; écart à G0 sur a_clean : n.d. point ; argument de l'écart 1 tenu : True ; non lancés : aucun.

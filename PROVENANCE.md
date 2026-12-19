@@ -1,6 +1,6 @@
 # Provenance
 
-This release was built from commit 95f5529 of the development repository, which is not public because it also holds the reading sheets with the benchmark texts. The tags below mark the order of the study; dates are UTC+1.
+This release was built from commit b4961c0 of the development repository, which is not public because it also holds the reading sheets with the benchmark texts. The tags below mark the order of the study; dates are UTC+1.
 
 | Tag | Date | Commit | Commit message |
 |---|---|---|---|
@@ -15,6 +15,8 @@ This release was built from commit 95f5529 of the development repository, which 
 | resultats-principaux | 2026-12-18 12:21:34 +0100 | 3c61ba6 | Main experiment: kernel B outputs (b1-b3, all blocks complete), frozen analysis; H1 supported on L5u, L5b, L2b (E 2.73, 1.10, 1.23 points), not on A4u (E -0.12, upper bound 0.34); H2 supported on L5u; results summary |
 | ecart-4 | 2026-12-18 12:30:23 +0100 | 21fd444 | Deviation 4: transformer arm on a T4 GPU; kernel k_bg generated from the reading (q80 for LABR and ASTD), offline smoke test passed |
 | noyau-bg-v1 | 2026-12-18 12:30:23 +0100 | 21fd444 | Deviation 4: transformer arm on a T4 GPU; kernel k_bg generated from the reading (q80 for LABR and ASTD), offline smoke test passed |
+| manuscrit-16p | 2026-12-18 17:39:59 +0100 | 35028f8 | Data availability: public repository achenna-source/arabic-sentiment-split-duplicates and Zenodo DOI 10.5281/zenodo.25391684 (all versions; v1.0 is 10.5281/zenodo.25391685) |
+| resultats-transformeur | 2026-12-19 15:53:54 +0100 | 439bdea | Bras transformeur (CAMeLBERT) : résultats et manuscrit complet |
 
 ## Frozen files
 

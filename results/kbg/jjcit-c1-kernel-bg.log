@@ -1,0 +1,249 @@
+[{"stream_name":"stderr","time":35.494013868,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":52.072886615,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 10938.56it/s]\n"}
+,{"stream_name":"stderr","time":52.094265585,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":52.094287082,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":52.094292685,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":52.094297167,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094300942,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094305115,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.09430881,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094312465,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094316173,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094319847,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094327479,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094330159,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":52.094332693,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":52.094335161,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":52.094337837,"data":"\n"}
+,{"stream_name":"stderr","time":52.094340254,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":52.09434279,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":52.094345742,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1161.96006051,"data":"13:01:54 L5u ded 1 n_train 48918 1118.3 s\n"}
+,{"stream_name":"stderr","time":1162.548734224,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 10820.99it/s]\n"}
+,{"stream_name":"stderr","time":1162.554893986,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":1162.554928243,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":1162.554932604,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1162.554935798,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554938909,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554942019,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554945032,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554981444,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554986945,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.55499113,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554994741,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.554998374,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1162.555002039,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":1162.55501082,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":1162.555014044,"data":"\n"}
+,{"stream_name":"stderr","time":1162.555016537,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1162.555019071,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1162.555021907,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":2273.011195255,"data":"13:20:25 L5u ale 1 n_train 48934 1111.0 s\n"}
+,{"stream_name":"stderr","time":2273.592271997,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 8792.81it/s]\n"}
+,{"stream_name":"stderr","time":2273.598268723,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":2273.598296314,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":2273.598302669,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":2273.598307146,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598311558,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598321571,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598324806,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598327611,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598330599,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.59833355,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598336491,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598339343,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2273.598342211,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":2273.598345232,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":2273.5983483,"data":"\n"}
+,{"stream_name":"stderr","time":2273.598351098,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2273.598353968,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2273.598357149,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":3381.279862084,"data":"13:38:53 L5u ded 2 n_train 48918 1108.2 s\n"}
+,{"stream_name":"stderr","time":3381.851158752,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 9488.62it/s]\n"}
+,{"stream_name":"stderr","time":3381.856982571,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":3381.857007083,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":3381.857012698,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":3381.857017229,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857021637,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857026217,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857030684,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857035173,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857039781,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857044251,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857048696,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857053074,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3381.857057475,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":3381.857061788,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":3381.85706629,"data":"\n"}
+,{"stream_name":"stderr","time":3381.857070469,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3381.857074833,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3381.857079623,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":4493.292508712,"data":"13:57:25 L5u ale 2 n_train 48934 1112.0 s\n"}
+,{"stream_name":"stderr","time":4493.87361104,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 9635.51it/s]\n"}
+,{"stream_name":"stderr","time":4493.879594,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":4493.879621777,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":4493.879627222,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":4493.879632019,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879636497,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879641065,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879645695,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.87966456,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879668419,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879671884,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879675597,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879679115,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":4493.879682762,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":4493.879686387,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":4493.879689994,"data":"\n"}
+,{"stream_name":"stderr","time":4493.879693487,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":4493.879696947,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":4493.879701073,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":5604.140706026,"data":"14:15:56 L5u ded 3 n_train 48918 1110.8 s\n"}
+,{"stream_name":"stderr","time":5604.701368739,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 10964.85it/s]\n"}
+,{"stream_name":"stderr","time":5604.707344456,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":5604.707372043,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":5604.707382538,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":5604.707386509,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707389901,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707412138,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707417346,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707422219,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707427374,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707431751,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707435875,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707440064,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":5604.707444244,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":5604.707448456,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":5604.707452694,"data":"\n"}
+,{"stream_name":"stderr","time":5604.707462654,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":5604.707468426,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":5604.707476464,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":6713.539246574,"data":"14:34:26 L5u ale 3 n_train 48934 1109.4 s\n"}
+,{"stream_name":"stderr","time":6714.564386485,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 12111.71it/s]\n"}
+,{"stream_name":"stderr","time":6714.570729849,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":6714.570758708,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":6714.570764321,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":6714.57076903,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570773483,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570778043,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.57078261,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.57078697,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570791635,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570796096,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570800806,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570805206,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6714.570832263,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":6714.570839064,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":6714.570843628,"data":"\n"}
+,{"stream_name":"stderr","time":6714.570847936,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6714.570852373,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6714.570857254,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":6789.403232935,"data":"14:35:41 A4u ded 1 n_train 5842 75.4 s\n"}
+,{"stream_name":"stderr","time":6789.95306666,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 14124.15it/s]\n"}
+,{"stream_name":"stderr","time":6789.959228974,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":6789.959252194,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":6789.959259402,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":6789.959266762,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959269912,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959286786,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959306033,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959309944,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959313401,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959316783,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.95932014,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959323588,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6789.959328579,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":6789.95933533,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":6789.959337799,"data":"\n"}
+,{"stream_name":"stderr","time":6789.959340099,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6789.959342401,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6789.959345018,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":6865.004312133,"data":"14:36:57 A4u ale 1 n_train 5843 75.6 s\n"}
+,{"stream_name":"stderr","time":6865.560894124,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 11104.01it/s]\n"}
+,{"stream_name":"stderr","time":6865.567467288,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":6865.567497317,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":6865.567503133,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":6865.567513784,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567517236,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567520272,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567523634,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.5675267,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567529765,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.56753274,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567535752,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567538776,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6865.567541834,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":6865.567544801,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":6865.567547816,"data":"\n"}
+,{"stream_name":"stderr","time":6865.567550755,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6865.567553812,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6865.567568483,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":6940.453224048,"data":"14:38:12 A4u ded 2 n_train 5842 75.4 s\n"}
+,{"stream_name":"stderr","time":6941.005769349,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 11215.02it/s]\n"}
+,{"stream_name":"stderr","time":6941.011908569,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":6941.011932902,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":6941.011938421,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":6941.011943022,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011947589,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011952231,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011956872,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011961375,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011965728,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011970211,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011974667,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.011979175,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":6941.01198359,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":6941.011987976,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":6941.011992489,"data":"\n"}
+,{"stream_name":"stderr","time":6941.011996869,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":6941.012001301,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":6941.012006165,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":7016.16178977,"data":"14:39:28 A4u ale 2 n_train 5843 75.7 s\n"}
+,{"stream_name":"stderr","time":7016.723059516,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 11510.26it/s]\n"}
+,{"stream_name":"stderr","time":7016.729180959,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":7016.729205656,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":7016.729214311,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":7016.729217396,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729220372,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729223406,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729238527,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729254921,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729259036,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.72926286,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729266274,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729270315,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7016.729274117,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":7016.729277599,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":7016.729281004,"data":"\n"}
+,{"stream_name":"stderr","time":7016.729284209,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7016.729287503,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7016.729291303,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":7091.560378708,"data":"14:40:44 A4u ded 3 n_train 5842 75.4 s\n"}
+,{"stream_name":"stderr","time":7092.111096042,"data":"\rLoading weights:   0%|          | 0/199 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 199/199 [00:00\u003c00:00, 9794.83it/s]\n"}
+,{"stream_name":"stderr","time":7092.117235295,"data":"[transformers] \u001b[1mBertForSequenceClassification LOAD REPORT\u001b[0m from: CAMeL-Lab/bert-base-arabic-camelbert-mix\n"}
+,{"stream_name":"stderr","time":7092.117264477,"data":"Key                                        | Status     | \n"}
+,{"stream_name":"stderr","time":7092.117270768,"data":"-------------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":7092.117275463,"data":"cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117281759,"data":"cls.predictions.decoder.bias               | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117289981,"data":"cls.predictions.transform.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.11729319,"data":"cls.seq_relationship.bias                  | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117296283,"data":"cls.seq_relationship.weight                | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117299344,"data":"cls.predictions.bias                       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117302409,"data":"cls.predictions.decoder.weight             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117305397,"data":"cls.predictions.transform.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117308472,"data":"cls.predictions.transform.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":7092.117311605,"data":"classifier.bias                            | MISSING    | \n"}
+,{"stream_name":"stderr","time":7092.117314769,"data":"classifier.weight                          | MISSING    | \n"}
+,{"stream_name":"stderr","time":7092.11731779,"data":"\n"}
+,{"stream_name":"stderr","time":7092.117320796,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":7092.117323816,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":7092.117337871,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":7167.187449271,"data":"14:41:59 A4u ale 3 n_train 5843 75.6 s\n"}
+,{"stream_name":"stdout","time":7167.187685504,"data":"14:41:59 done 7165.7 s\n"}
+,{"stream_name":"stderr","time":7173.393086148,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7173.393125191,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7173.649699798,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7173.649741483,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7174.481508914,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7175.587930955,"data":"[NbConvertApp] Writing 390043 bytes to __results__.html\n"}
+]

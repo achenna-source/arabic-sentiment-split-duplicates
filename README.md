@@ -68,7 +68,8 @@ leaked = set(read_indices("splits/LABR/5class-unbalanced-test-leaked.txt"))
 | `results/g0/` | feasibility check: prevalence and a single linear model per split |
 | `results/ka/` | kernel A: duplicate clusters, removal sets, matched random removals, reading-sheet key |
 | `results/kb/` | kernel B: test predictions of every training condition (linear SVM and logistic regression) |
-| `results/analyse/` | the frozen analysis of kernel B (`analyse_principale.json`, `rapport_principal.md`) |
+| `results/kbg/` | transformer arm: test predictions of CAMeLBERT on L5u and A4u (three DEDUP seeds, three matched random removals), log and manifest |
+| `results/analyse/` | the frozen analysis of kernel B and of the transformer arm (`analyse_principale.json`, `rapport_principal.md`) |
 | `lecture/` | blind check of the near-duplicate detector: answers of both readers, agreement, report |
 | `analyze_g0.py`, `analyze_main.py` | analysis scripts, committed before the runs they analyse |
 | `lecture_ia.py`, `make_reading_xlsx.py`, `rebuild_reading_texts.py` | reading-sheet tools |
@@ -79,12 +80,12 @@ leaked = set(read_indices("splits/LABR/5class-unbalanced-test-leaked.txt"))
 
 ## Reproducing the study
 
-1. **Kernels.** `kaggle/k_g0`, `kaggle/k_a` and `kaggle/k_b1` to `k_b3` ran on Kaggle CPU sessions (Python 3.13, numpy 2.1.3, scikit-learn 1.6.1). Each kernel downloads the benchmarks from their original repositories and writes its outputs to the working directory; their logs and manifests are in `results/`. Push one with `kaggle kernels push -p kaggle/k_a` after setting your own user name in its `kernel-metadata.json`.
+1. **Kernels.** `kaggle/k_g0`, `kaggle/k_a` and `kaggle/k_b1` to `k_b3` ran on Kaggle CPU sessions (Python 3.13, numpy 2.1.3, scikit-learn 1.6.1). Each kernel downloads the benchmarks from their original repositories and writes its outputs to the working directory; their logs and manifests are in `results/`. `kaggle/k_bg` ran on a Kaggle T4 GPU session (torch 2.11.0, transformers 5.20.2) in about two hours. Push one with `kaggle kernels push -p kaggle/k_a` after setting your own user name in its `kernel-metadata.json`.
 2. **Analysis.** `python analyze_main.py principal` recomputes `results/analyse/` from the released kernel outputs.
 3. **Blind check.** `python -I rebuild_reading_texts.py` downloads LABR and ASTD at the recorded commits and rebuilds the two reading sheets, checked against the hashes of the sheets that were read. The answers of the two readers are in `lecture/lecteurs/`, their summary in `lecture/lecture_resultats.json` and `lecture/accord_lecteurs.json`.
 4. **Tests.** `python -I tests/test_kernel_a.py`, `tests/test_kernel_b_units.py`, `tests/test_kernel_b_e2e.py` and `tests/test_rebuild_reading.py` run offline on synthetic corpora.
 
-The transformer arm of the study (CAMeLBERT, `kaggle/k_bg`) is prepared and tested but had not run when this version was released. Its outputs will be added in a later version.
+The transformer arm (CAMeLBERT, `kaggle/k_bg`) ran on 2026-12-19, after the results of kernel B were known, with the settings frozen in the protocol unchanged; the only amendment that concerns it (amendment 4) fixed the GPU type before it ran. Its outputs are in `results/kbg/`.
 
 ## Frozen records
 
@@ -94,6 +95,7 @@ The protocols, amendments and result summaries were written in French during the
 |---|---|
 | porte G0 | feasibility check |
 | noyau A, noyau B | kernel A, kernel B |
+| bras transformeur (k_bg) | transformer arm |
 | écart | dated amendment to the protocol |
 | COMPLET, DÉDUP, ALÉ | FULL, DEDUP, RAND conditions |
 | lecteur, leurre | reader, decoy pair |
@@ -103,7 +105,12 @@ The protocols, amendments and result summaries were written in French during the
 
 - Code (`*.py`): MIT License (`LICENSE`).
 - Indices, results and documents: Creative Commons Attribution 4.0 International (CC BY 4.0).
-- The benchmarks keep their own terms: LABR is distributed under GPL-2.0, ASTD and HARD by their authors. This repository contains no text from them.
+- The benchmarks keep their own terms: LABR and ASTD are distributed under GPL-2.0; HARD is distributed by its authors without an explicit license, with a request to cite their paper. This repository contains no text from them.
+
+## Versions
+
+- 1.1.0 (2026-12-19): outputs and analysis of the transformer arm.
+- 1.0.0 (2026-12-18): first release.
 
 ## Citation
 
